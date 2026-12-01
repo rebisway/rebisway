@@ -15,7 +15,7 @@ I develop and maintain these projects independently, with a focus on practical t
 | [OpenPostPro](https://github.com/rebisway/openpostpro) | Open-source CAD/CAM software for drawing, toolpath generation, nesting, simulation and CNC machine control. |
 | [FreeSpeech](https://github.com/rebisway/freespeech) | End-to-end encrypted messaging for Android, Windows and Linux, with public or self-hosted servers. |
 | [Binote](https://github.com/rebisway/binote) | Local text editor for writing and revising documents, with spelling, grammar, style analysis and version tracking. |
-| [Ils ont voté](https://github.com/rebisway/ilsontvote) | Open-data platform showing how elected representatives vote in the French National Assembly, Senate and European Parliament. |
+| [Ils ont voté](https://github.com/rebisway/ilsontvote) | Open-data platform tracking elected representatives’ votes in France, the UK, the USA, Italy, Canada and Switzerland, with tools for exploring parliamentary activity. |
 
 ### Libraries and developer tools
 
