@@ -1,10 +1,10 @@
 # Thomas Gourgnier
 
-**Software engineer · Open-source developer · Author**
+**Independent Software Engineer · Open-source Developer · Author**
 
-I design and develop software, mostly in C++, C# and Python. My projects cover desktop applications, CAD/CAM, secure communication, text processing and open data.
+I design, develop and maintain software independently, primarily using C++, C# and Python.
 
-I develop and maintain these projects independently, with a focus on practical tools, technical control and open-source software.
+My projects range from interactive visualization and CAD/CAM to secure communication, text processing and open data. I work across the entire development process, from software architecture and core algorithms to user interfaces and distribution.
 
 ## Projects
 
@@ -12,17 +12,26 @@ I develop and maintain these projects independently, with a focus on practical t
 
 | Project | Description |
 |---|---|
-| [OpenPostPro](https://github.com/rebisway/openpostpro) | Open-source CAD/CAM software for drawing, toolpath generation, nesting, simulation and CNC machine control. |
-| [FreeSpeech](https://github.com/rebisway/freespeech) | End-to-end encrypted messaging for Android, Windows and Linux, with public or self-hosted servers. |
-| [Binote](https://github.com/rebisway/binote) | Local text editor for writing and revising documents, with spelling, grammar, style analysis and version tracking. |
-| [Ils ont voté](https://github.com/rebisway/ilsontvote) | Open-data platform tracking elected representatives’ votes in France, the UK, the USA, Italy, Canada and Switzerland, with tools for exploring parliamentary activity. |
+| [Evisto](https://github.com/rebisway/evisto) | A visual environment for creating zoomable, interactive presentations, with Python-driven widgets, forms, charts, dashboards, dynamic data and MCP integration. |
+| [OpenPostPro](https://github.com/rebisway/openpostpro) | Open-source CAD/CAM software for drawing, toolpath generation, nesting, simulation and direct CNC machine control. |
+| [FreeSpeech](https://github.com/rebisway/freespeech) | End-to-end encrypted messaging without accounts or phone numbers, for Android, Windows and Linux. [Client](https://github.com/rebisway/freespeech-client) · [Server](https://github.com/rebisway/freespeech-server) · [Common library and protocol](https://github.com/rebisway/freespeech-common). |
+| [Binote](https://github.com/rebisway/binote) | Local writing and text revision software with spelling, grammar and style analysis, Markdown support and version tracking. |
+| [Ils ont voté](https://github.com/rebisway/ilsontvote) | An open-data platform documenting parliamentary votes and the activities of elected representatives in France, the UK, the USA, Italy, Canada and Switzerland. |
 
-### Libraries and developer tools
+### C++ libraries and developer tools
 
 | Project | Description |
 |---|---|
-| [cpp-python-scripting](https://github.com/rebisway/cpp-python-scripting) | Embed Python scripting in C++ applications, without writing binding code. |
-| [Grammar Engine](https://github.com/rebisway/grammar-engine) | Multilingual spelling and grammar analysis engine. |
+| [imgui-app](https://github.com/rebisway/imgui-app) | A C++20 framework for Dear ImGui desktop applications, with automatic Vulkan/OpenGL selection, a unified 2D/3D rendering layer, window and platform management, font handling, themes and script-driven UI testing. |
+| [imgui-widgets](https://github.com/rebisway/imgui-widgets) | Reusable Dear ImGui widgets, including form fields, a Markdown renderer, a prose editor and text analysis integration. |
+| [cpp-python-scripting](https://github.com/rebisway/cpp-python-scripting) | Embed Python scripting in C++ applications without having to write binding code. |
+| [Grammar Engine](https://github.com/rebisway/grammar-engine) | Multilingual spelling and grammar analysis engine for French, English and Spanish. |
+
+## Approach
+
+I favour independent software development, open technologies and practical solutions. I pay particular attention to architecture, algorithms and the relationship between technical capabilities and their actual use.
+
+Most of these projects are developed and maintained independently.
 
 ## Other interests
 
