@@ -12,7 +12,7 @@ My projects range from interactive visualization and CAD/CAM to secure communica
 
 | Project | Description |
 |---|---|
-| [Evisto](https://github.com/rebisway/evisto) | A visual environment for creating zoomable, interactive presentations, with Python-driven widgets, forms, charts, dashboards, dynamic data and MCP integration. |
+| [Evisto](https://github.com/rebisway/evisto) | a visual environment for dynamic presentations, dashboards, simulation and control. Compose interactive widgets on a zoomable canvas, connect data sources and extend with Python. Markdown, charts, spell checking, presenter mode. C++20 / Dear ImGui / Vulkan. Windows & Linux. |
 | [OpenPostPro](https://github.com/rebisway/openpostpro) | Open-source CAD/CAM software for drawing, toolpath generation, nesting, simulation and direct CNC machine control. |
 | [FreeSpeech](https://github.com/rebisway/freespeech) | End-to-end encrypted messaging without accounts or phone numbers, for Android, Windows and Linux. [Client](https://github.com/rebisway/freespeech-client) · [Server](https://github.com/rebisway/freespeech-server) · [Common library and protocol](https://github.com/rebisway/freespeech-common). |
 | [Binote](https://github.com/rebisway/binote) | Local writing and text revision software with spelling, grammar and style analysis, Markdown support and version tracking. |
